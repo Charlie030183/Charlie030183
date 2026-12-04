@@ -2,8 +2,10 @@
 
 Desenvolvo aplicativos e ferramentas de automação com foco em acessibilidade.
 
-## Ayla Link
+## Ayla IA
 
-Criei o Ayla Link para reduzir o uso repetitivo do teclado e do mouse. A ferramenta permite que um assistente execute ações autorizadas no computador, como navegar entre abas e preencher campos. Quem está usando mantém o controle e pode interromper a automação pela tecla Esc.
+Desenvolvo a Ayla IA, uma assistente pessoal que usa o histórico das conversas para ajudar cada pessoa a retomar assuntos e lembrar informações ao longo do tempo.
+
+*Aprende com você. Lembra pra você.*
 
 [Contato profissional no LinkedIn](https://www.linkedin.com/in/83castilhojr/)
